@@ -25,6 +25,7 @@ public sealed class DesolationSystemMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         if (context.Language.StartsWith("zh", StringComparison.OrdinalIgnoreCase)) Settings.Language = DesoSettings.Chinese;
         Purpose = context.RngPurpose;
         var group = context.AddSettings(Settings);

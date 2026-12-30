@@ -102,7 +102,7 @@ sealed partial class DesoSystem
         bool machine = carried.Race?.IsRobot == true && cfg.AscCybRecruit && Gates.Reached(cold, cfg, Gates.Realm.Cyber);
         if (!beast && !machine) return;
 
-        if (JoinPlayer.Invoke(null, [world, population, slot]) is true) world.Post($"{carried.Name} joined your squad.");
+        if (JoinPlayer.Invoke(null, [world, population, slot]) is true) world.Post((global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"{carried.Name} теперь в вашем отряде." : $"{carried.Name} joined your squad."));
     }
 
     /// <summary>

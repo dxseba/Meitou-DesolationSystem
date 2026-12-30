@@ -75,7 +75,7 @@ sealed partial class DesoSystem
         var loose = pocket.Items.Where(i => i.Section == "main" && i.Quantity > 0).ToList();
         if (loose.Count == 0)
         {
-            world.Post($"{victim.Name} has nothing to take.");
+            world.Post((global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"{victim.Name}: нечего взять." : $"{victim.Name} has nothing to take."));
             return;
         }
 
@@ -84,17 +84,17 @@ sealed partial class DesoSystem
         unit.Quantity = 1;
         if (!bag.Add(unit))
         {
-            world.Post($"{thief.Name} has no room for it.");
+            world.Post((global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"{thief.Name}: недостаточно места." : $"{thief.Name} has no room for it."));
             return;
         }
 
         pocket.RemoveOne(item);
-        world.Post($"{thief.Name} lifted {unit.ShownName()} from {victim.Name}.");
+        world.Post((global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"{thief.Name}: украдено «{unit.ShownName()}» у персонажа {victim.Name}." : $"{thief.Name} lifted {unit.ShownName()} from {victim.Name}."));
     }
 
     void Caught(World world, CharacterId thief, CharacterId victim, int faction)
     {
         if (Crimes is { } crimes) crimes.StealRoll(world, thief, victim, 0, faction, victim);
-        world.Post("Pickpocket failed.");
+        world.Post((global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? "Карманная кража не удалась." : "Pickpocket failed."));
     }
 }

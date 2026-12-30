@@ -1,0 +1,463 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Center"
+msgstr "Центр"
+
+msgid "Player only"
+msgstr "Только игрок"
+
+msgid "NPC only"
+msgstr "Только NPC"
+
+msgid "Language"
+msgstr "Язык"
+
+msgid "General"
+msgstr "Общие"
+
+msgid "Scope"
+msgstr "Область действия"
+
+msgid "TargetScope: who the base perks apply to (F6 cycles it). Supreme Realms are player-only."
+msgstr "TargetScope: на кого распространяются базовые льготы (F6 циклически). Supreme Realms — это только игроки."
+
+msgid "Attack speed cap"
+msgstr "Предел скорости атаки"
+
+msgid "AttackSpeedCap: the fastest an attack may play (blocks: 4, or 8 at 9.6)."
+msgstr "AttackSpeedCap: самая быстрая атака (блоки: 4 или 8) 9.6)."
+
+msgid "Custom cap"
+msgstr "Свой предел"
+
+msgid "CustomAttackSpeedEnabled: use the custom value below instead of the tier."
+msgstr "CustomAttackSpeedEnabled: используйте пользовательское значение ниже, а не на уровне."
+
+msgid "Custom cap value"
+msgstr "Значение предела"
+
+msgid "CustomAttackSpeedCap (0.1 to 100)."
+msgstr "CustomAttackSpeedCap0.1 до 100)."
+
+msgid "Supreme Realms"
+msgstr "Высшие царства"
+
+msgid "EnableAscension: the five realms (player characters with every listed stat at 90+). 9 + 0 toggles it."
+msgstr "EnableAscension: пять миров (игроки с каждым перечисленным статусом на 90+). 9 + 0 переключает его."
+
+msgid "Hide the cards"
+msgstr "Спрячь карты"
+
+msgid "Mastery threshold"
+msgstr "Порог мастерства"
+
+msgid "MasteryThreshold: the weapon level the mastery perks start above."
+msgstr "Порог мастерства: уровень оружия, перки мастерства начинаются выше."
+
+msgid "Thresholds"
+msgstr "пороговые значения"
+
+msgid "Strength gap"
+msgstr "Разрыв в прочности"
+
+msgid "StrengthGapThreshold: the Strength gap a block recoil starts above."
+msgstr "StrengthGapThreshold: Разрыв прочности блок отдачи начинается выше."
+
+msgid "Recoil per 10"
+msgstr "Отдача за 10"
+
+msgid "RecoilDamagePer10: blunt damage to each arm per 10 Strength gap above it."
+msgstr "RecoilDamagePer10: тупое повреждение каждой руки на 10 прочных разрывов над ней."
+
+msgid "Defence mastery"
+msgstr "мастерство в обороне"
+
+msgid "DefenseMastery: melee defence above which recoil never hurts."
+msgstr "DefenseMastery: защита ближнего боя, выше которой отдача никогда не болит."
+
+msgid "Phantom Movement dexterity"
+msgstr "Призрачная ловкость движения"
+
+msgid "CounterThreshold."
+msgstr "Контрпорог."
+
+msgid "Hyper Armor strength"
+msgstr "Сила гиперброни"
+
+msgid "Shockwave strength"
+msgstr "Сила ударной волны"
+
+msgid "Master Porter labouring / engineering"
+msgstr "Мастер Портер Трудовой / инженерный"
+
+msgid "TitanLabour, TitanEng."
+msgstr "ТитанЛейбор, ТитанЭнг."
+
+msgid "Field Rations farming / cooking"
+msgstr "Сельское хозяйство / кулинария"
+
+msgid "ChefFarm, ChefCook."
+msgstr "ШефФарм, ШефКук."
+
+msgid "Master Key lockpicking / engineering / science"
+msgstr "Master Key lockpicking / Инженерия / Наука"
+
+msgid "MasterKeyLock, MasterKeyEng, MasterKeySci."
+msgstr "МастерКейЛок, МастерКейЭнг, МастерКэйСки."
+
+msgid "Silent Touch stealth / assassination"
+msgstr "Скриншоты из игры Silent Touch stealth / Killing"
+
+msgid "SilentStealth, SilentAssassin."
+msgstr "Молчаливый Стелс, молчаливый убийца."
+
+msgid "Pickpocket stealth / thieving"
+msgstr "Pickpocket stealth / Воровство"
+
+msgid "PickpocketStealth, PickpocketThieving."
+msgstr "PickpocketStealth, Воровство карманников."
+
+msgid "Pickpocket reach"
+msgstr "Карманный доступ"
+
+msgid "Prosthetic Tuning medic / science / robotics"
+msgstr "Prosthetic Tuning Медик / Наука / Роботы"
+
+msgid "Effect scale"
+msgstr "Масштаб эффекта"
+
+msgid "The original's global effect scale: every mastery perk's value times this."
+msgstr "Глобальная шкала эффекта оригинала: ценность каждого мастерства умножает это."
+
+msgid "Strength Armor Penetration"
+msgstr "Проникновение брони Сила"
+
+msgid "Base stats"
+msgstr "Базовая статистика"
+
+msgid "Strength Gap Recoil"
+msgstr "Откат силового разрыва"
+
+msgid "Defense Mastery Immunity"
+msgstr "Иммунитет мастерства обороны"
+
+msgid "Titan Shockwave"
+msgstr "Ударная волна Титана"
+
+msgid "Shockwave Resist"
+msgstr "Стойкость ударной волны"
+
+msgid "Perception Synergy"
+msgstr "Восприятие синергии"
+
+msgid "Last Light"
+msgstr "Последний свет"
+
+msgid "Toughness Reduction"
+msgstr "Сокращение жесткости"
+
+msgid "Lightning Counter"
+msgstr "Молниеносный счетчик"
+
+msgid "Athletics Momentum"
+msgstr "Легковой момент"
+
+msgid "Aquatic Dragon"
+msgstr "Водный дракон"
+
+msgid "P211 / P23 two-state switch"
+msgstr "P211 / P23 двухсоставной переключатель"
+
+msgid "Tough Vitality"
+msgstr "Жесткая жизнеспособность"
+
+msgid "TOUGHPHP"
+msgstr "ТЕУГФП"
+
+msgid "Wind-Eroded Wall"
+msgstr "Стена, разрушенная ветром"
+
+msgid "P222 (off by default, as the original)"
+msgstr "P222 (выключен по умолчанию, как оригинал)"
+
+msgid "Evasion Master"
+msgstr "Мастер по уклонению"
+
+msgid "Iron Guard"
+msgstr "Железная гвардия"
+
+msgid "Katana Tear"
+msgstr "Катана Слеза"
+
+msgid "Weapon mastery"
+msgstr "Оружейное мастерство"
+
+msgid "Saber Guard"
+msgstr "Сабляная гвардия"
+
+msgid "Hackers Mastery"
+msgstr "Мастерство хакеров"
+
+msgid "Blunt Impact"
+msgstr "Блестящий эффект"
+
+msgid "Heavy Onslaught"
+msgstr "Тяжелый натиск"
+
+msgid "Polearm Supremacy"
+msgstr "Превосходство Polearm"
+
+msgid "Martial Burst"
+msgstr "Мартиал Бёрст"
+
+msgid "Crossbow Mastery"
+msgstr "Кроссбоу Мастеринг"
+
+msgid "Squad Volley"
+msgstr "Отряд Волей"
+
+msgid "Master Ryu"
+msgstr "Мастер Рю"
+
+msgid "RYU_SYS"
+msgstr "РЮ_СИ"
+
+msgid "Hemostasis Miracle"
+msgstr "Чудо гемостаза"
+
+msgid "Professions"
+msgstr "профессии"
+
+msgid "Master Hemopoiesis"
+msgstr "Мастер гемопоэзии"
+
+msgid "Battlefield Healing"
+msgstr "Исцеление Battlefield"
+
+msgid "Field Rations"
+msgstr "Полевые отношения"
+
+msgid "Field Nutrition"
+msgstr "Полевое питание"
+
+msgid "Nano-Repair"
+msgstr "Наноремонт"
+
+msgid "Master Porter"
+msgstr "Мастер Портер"
+
+msgid "Blade Unity"
+msgstr "Бледное единство"
+
+msgid "Steel Body"
+msgstr "Стальной корпус"
+
+msgid "Physical Sanctification: damage -10%"
+msgstr "Физическое освящение: повреждение 10%"
+
+msgid "Physical Sanctification: flesh regen"
+msgstr "Физическое освящение: реген плоти"
+
+msgid "Physical Sanctification: blood floor"
+msgstr "Физическое освящение: пол крови"
+
+msgid "Physical Sanctification: no injury penalties"
+msgstr "Физическое освящение: нет штрафов за травмы"
+
+msgid "Universal Mastery: speed"
+msgstr "Универсальное мастерство: скорость"
+
+msgid "Universal Mastery: damage"
+msgstr "Универсальное мастерство: урон"
+
+msgid "Universal Mastery: parry"
+msgstr "Универсальное мастерство: парри"
+
+msgid "ASC_MART_BLOCK (parry +50%)"
+msgstr "ASC_MART_BLOCK (сборник +50%)"
+
+msgid "Wilderness Sovereign: pack sync"
+msgstr "Wilderness Sovereign: синхронизация пакетов"
+
+msgid "Wilderness Sovereign: pack buff"
+msgstr "Оригинальное название: Wilderness Sovereign: Pack Buff"
+
+msgid "Wilderness Sovereign: pack boon"
+msgstr "Оригинальное название: Wilderder Sovereign: Pack Boon"
+
+msgid "Wilderness Sovereign: carry to recruit"
+msgstr "Оригинальное название: Wilderness Sovereign: carry to recruit"
+
+msgid "Wilderness Sovereign: beasts stay peaceful"
+msgstr "Оригинальное название: Wilderness Sovereign: Animals Stay Peace"
+
+msgid "Physical Sanctification: limb lock"
+msgstr "Физическое освящение: блокировка конечностей"
+
+msgid "Physical Sanctification: no KO"
+msgstr "Физическое освящение: нет КО"
+
+msgid "Universal Mastery: reach"
+msgstr "Универсальное мастерство: достижение"
+
+msgid "Universal Mastery: true damage"
+msgstr "Универсальное мастерство: чистый урон"
+
+msgid "Shadow Sovereign: sure kill"
+msgstr "Суверенный Тени: Убей"
+
+msgid "Shadow Sovereign: blue eye"
+msgstr "Shadow Sovereign: голубой глаз"
+
+msgid "Shadow Sovereign: shake off attackers"
+msgstr "Shadow Sovereign: отпусти нападающих"
+
+msgid "Shadow Sovereign: no crime"
+msgstr "Shadow Sovereign: без преступлений"
+
+msgid "Cybernetic Overlord: machine upkeep"
+msgstr "Кибернетический повелитель: машинное обслуживание"
+
+msgid "Cybernetic Overlord: disable machines"
+msgstr "Кибернетический повелитель: отключите машины"
+
+msgid "Cybernetic Overlord: carry to recruit"
+msgstr "Кибернетический повелитель: вербовать"
+
+msgid "Heavenly Artifice"
+msgstr "Небесная Искусственность"
+
+msgid "ASC_ART_* (craft speed, quality, output)"
+msgstr "ASC_ART_* (скорость, качество, выход)"
+
+msgid "Shadow Step"
+msgstr "Теневой шаг"
+
+msgid "Extra perks"
+msgstr "Дополнительные льготы"
+
+msgid "Phantom Movement"
+msgstr "Фантомное движение"
+
+msgid "Turret Barrage"
+msgstr "Башня Барраж"
+
+msgid "Prosthetic Tuning"
+msgstr "Протезная настройка"
+
+msgid "Grand Fletcher"
+msgstr "Великий Флетчер"
+
+msgid "Phantom Pickpocket"
+msgstr "Фантомный карманник"
+
+msgid "P24 (V by default)"
+msgstr "P24 (V по умолчанию)"
+
+msgid "Silent Touch"
+msgstr "Безмолвное прикосновение"
+
+msgid "Master Key"
+msgstr "Ключ мастера"
+
+msgid "Silent Verdict"
+msgstr "Молчаливый вердикт"
+
+msgid "ASSN_SYS: the Assassinate card's mode"
+msgstr "ASSN_SYS: режим карты убийцы"
+
+msgid "Assassinate mode"
+msgstr "Убийственный режим"
+
+msgid "The Assassinate card: Sneak (270 s out) or Harvest (silent kill). Assassination above 60, player characters."
+msgstr "Карта убийцы: прокрасться (270 с) или собрать урожай (тихое убийство). Убийство выше 60, персонажи игроков."
+
+msgid "Pickpocket failed."
+msgstr "Карманник провалился."
+
+msgid "Update Attack Speed Uncapped for combined speed caps"
+msgstr "Обновление Attack Speed Uncapped для комбинированных скоростных шапок"
+
+msgid "Attack Speed Uncapped supplies both combat caps"
+msgstr "Оба ограничения скорости боя задаёт Attack Speed Uncapped"
+
+msgid "Show or hide the Desolation cards and monitor"
+msgstr "Показать или скрыть карты Desolation и монитор"
+
+msgid "Switch the Desolation scope"
+msgstr "Переключите область опустошения"
+
+msgid "Switch the Supreme Realms on or off"
+msgstr "Переключите Высшие Миры на или выключите"
+
+msgid "Str Pierce"
+msgstr "Стр. Пирс"
+
+msgid "Defense Master"
+msgstr "Магистр обороны"
+
+msgid "Perceptive Insight"
+msgstr "Проницательное видение"
+
+msgid "Physical Sanctification"
+msgstr "Физическое освящение"
+
+msgid "Universal Weapon Mastery"
+msgstr "Универсальное мастерство оружия"
+
+msgid "Shadow Sovereign"
+msgstr "Суверенный Тень"
+
+msgid "Cybernetic Overlord"
+msgstr "Кибернетический повелитель"
+
+msgid "Wilderness Sovereign"
+msgstr "Дикая природа Суверен"
+
+msgid "Afterimage Step"
+msgstr "Похожие: Afterimage Step"
+
+msgid "Sleight of Hand"
+msgstr "Схватка рук"
+
+msgid "Player Only"
+msgstr "Только игрок"
+
+msgid "NPC Only"
+msgstr "Только NPC"
+
+msgid "Scope: "
+msgstr "Сфера охвата: "
+
+msgid "Atk Speed Cap "
+msgstr "Предел скорости атаки "
+
+msgid "Supreme Realms: ON"
+msgstr "Высшие сферы: ON"
+
+msgid "Supreme Realms: OFF"
+msgstr "Высшие царства: OFF"
+
+msgid "Ryu: "
+msgstr "Рю: "
+
+msgid "Assassinate: "
+msgstr "Убийца: "
+
+msgid "Perk Codex"
+msgstr "Кодекс Perk"
+
+msgid "Desolation System - active perks"
+msgstr "Система запустения - активные перки"
+
+msgid "No active perks"
+msgstr "Никаких активных льгот"
+
+msgid "No inspected character"
+msgstr "Не проверяемый характер"
+
+msgid "Hyper Armor"
+msgstr "Устойчивость к прерыванию"
